@@ -1,2 +1,2 @@
-# first-authentication-rep
+# first authentication rep
 Authentication repository for tests.
